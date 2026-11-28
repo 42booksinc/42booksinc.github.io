@@ -40,7 +40,7 @@ ol.toc{padding-left:1.2em}ol.toc li{padding:3px 0}
 /* catálogo */
 .intro{padding:64px 0 36px;max-width:760px}
 .intro h1{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:clamp(44px,7vw,84px);line-height:.98;margin:0 0 18px}
-.intro p{font-size:22px;color:var(--mut);margin:0}
+.intro p{font-size:22px;color:var(--mut);margin:0 0 12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:40px 28px;padding:12px 0 64px}
 .tile{text-decoration:none;display:block}
 .tile .plate{background:var(--c);padding:22px;transition:transform .2s}
@@ -48,6 +48,13 @@ ol.toc{padding-left:1.2em}ol.toc li{padding:3px 0}
 .tile img{width:100%;height:auto;display:block;box-shadow:0 10px 24px rgba(0,0,0,.3)}
 .tile .t{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:21px;line-height:1.15;margin:14px 0 4px}
 .tile .s{color:var(--mut);font-size:16px;line-height:1.35}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.chip{border:1px solid var(--ink);padding:8px 12px;text-decoration:none;font-size:11px}
+.chip:hover{background:var(--ink);color:var(--paper)}
+blockquote.excerpt{margin:0;padding:22px 26px;background:var(--paper2);border-left:4px solid var(--c);font-size:18px}
+blockquote.excerpt footer{border:0;padding:8px 0 0;margin:0;color:var(--mut)}
+article a{color:var(--c)}
+@media (prefers-color-scheme:dark){article a{color:var(--ink)}}
 footer{border-top:1px solid var(--rule);padding:28px 0 48px;color:var(--mut);margin-top:40px}
 @media (max-width:820px){
  .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:32px}
