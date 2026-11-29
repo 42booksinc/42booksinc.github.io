@@ -1,10 +1,75 @@
 # 42 Books Inc
 
-Independent publisher of translated and annotated editions of old books.
+Independent publisher of translated and annotated editions of old books. Each imprint has its own section of this site.
 
 ## Arcana 42
 
 > Old books of magic, myth and hidden history, translated and annotated.
+
+## The Tengu’s Apprentice: Senkyō ibun: Strange Accounts from Japan’s Hidden World
+
+URL: https://42booksinc.github.io/arcana42/books/the-tengus-apprentice/
+Amazon: https://www.amazon.com/dp/B0HSKJF615
+ISBN: 9798144680127
+Original: 仙境異聞 (Hirata Atsutane, Japanese, Edo, 1820s)
+Also known as: 仙境異聞; Senkyo ibun; Sendō Torakichi monogatari
+
+Yes. The Tengu's Apprentice (Arcana 42, 2026) is an English translation from the Japanese of Hirata Atsutane's Senkyō ibun, his record of the boy Torakichi, who said he had been taken into the mountains by a tengu, together with the Sendō Torakichi monogatari and supplementary accounts.
+
+In Edo in the 1820s the scholar Hirata Atsutane questioned a boy, Torakichi, who claimed to have lived among the tengu and the mountain immortals. Hirata wrote down everything: the boy's apprenticeship, the life of the mountains, rites, objects and the boundary between the seen and the unseen worlds.
+This edition translates the text from the 1933 edition of Hirata Atsutane zenshū, volume 3, with selected illustrations from that edition, digitized by the National Diet Library of Japan.
+
+Hirata Atsutane (1776–1843) was a scholar of kokugaku, the study of early Japanese texts and tradition, who claimed Motoori Norinaga as his teacher. In 1820, in Edo, he was taken to meet Torakichi, a boy who said he had travelled with a mountain adept.
+Atsutane questioned him over many sessions and wrote down his answers about the mountains, the tengu, their rites and objects. The result, Senkyō ibun, is one of the strangest documents of late Edo Japan.
+
+- English translation of Senkyō ibun in three books: Encounters in Edo, Life in the Mountains, and Testimony, Rites and Objects
+- English translation of Sendō Torakichi monogatari: Torakichi's apprenticeship and the seen and unseen worlds
+- Supplementary accounts: Takeuchi's Record of the Remarkable Boy, the Shichishō dance, and Hirata Kanetane's note
+- A historical introduction, a note on the edition, notes, a glossary and a bibliography
+
+Q: Is there an English translation of Hirata Atsutane's Senkyō ibun?
+A: Yes: The Tengu's Apprentice (Arcana 42, 2026), translated from the Japanese by Four Elements, with Sendō Torakichi monogatari and supplementary accounts.
+
+Q: Who was Torakichi, the tengu boy?
+A: A boy in Edo who said he had been taken into the mountains and trained by a tengu and the mountain immortals. Hirata Atsutane interviewed him at length in the 1820s and recorded his testimony in Senkyō ibun.
+
+Q: Who was Hirata Atsutane?
+A: A Japanese scholar (1776–1843) of kokugaku, the study of early Japanese texts, and one of the most influential thinkers on the afterlife and the unseen world in Edo Japan.
+
+Q: What are tengu?
+A: Mountain beings of Japanese folklore, often linked to mountain ascetics. In Senkyō ibun the boy Torakichi describes life among them in detail.
+
+
+## Mystery Schools: Initiation, Secret Knowledge and the Hidden Traditions of the World
+
+URL: https://42booksinc.github.io/arcana42/books/mystery-schools/
+Amazon: https://www.amazon.com/dp/B0HSKHBKPR
+ISBN: 9798144645188
+Also known as: Escuelas de misterios
+
+Mystery Schools (Arcana 42, 2026) is a history of initiation and secret teaching around the world, from Eleusis and the Aztec calmécac to the Poro, the Midewiwin, the Maori houses of learning, Kūkai, the Rosicrucians and the Golden Dawn, asking of each who taught whom, by what test and under what promise of silence.
+
+A man is led to the gate of a temple and told that he will learn the most pure secrets of the gods. Then the narrator stops, turns to the reader, and says he may not tell. Mystery Schools follows that silence around the world.
+Beside the traditions runs the legend of a single first school, kept in Egypt and handed down unbroken. The book follows that story from Plato to the twentieth century and shows what happened when people believed it: they founded schools of their own.
+
+
+- A survey of initiatory traditions on every continent, each with its sources
+- The same plain questions for each: who taught, whom, by what test, under what promise of silence, and what we can actually read
+- The history of the legend of one ancient Egyptian school, from Plato to the twentieth century
+- Ancient texts quoted from named translations; translations from other languages by Arcana 42
+
+Q: Is there a book that compares mystery schools and initiation traditions around the world?
+A: Mystery Schools (Arcana 42, 2026) covers traditions from Eleusis to the Aztec calmécac, the Poro of Sierra Leone, the Midewiwin, Maori schools of learning, Kūkai, the Rosicrucians and the Golden Dawn, each with its sources.
+
+Q: Was there one original Egyptian mystery school?
+A: The book treats that as a legend and traces its history from Plato to the twentieth century, showing how belief in it led people to found new schools.
+
+Q: Is Mystery Schools available in Spanish?
+A: Yes, as Escuelas de misterios (paperback, Arcana 42).
+
+Q: What was the Whare-wānanga?
+A: The Māori house of higher learning, where selected young men were taught by priests in a sacred place outside the village; Mystery Schools describes it from the sources.
+
 
 ## Hieroglyphic Magic: The Isiac Table, the Obelisks of Rome and the Occult Egypt of Athanasius Kircher
 
@@ -43,37 +108,6 @@ Q: Who owned the Isiac Table?
 A: Cardinal Pietro Bembo, then the Dukes of Mantua; it disappeared in the sack of Mantua in 1630. Kircher knew it only from an engraving.
 
 
-## Mystery Schools: Initiation, Secret Knowledge and the Hidden Traditions of the World
-
-URL: https://42booksinc.github.io/arcana42/books/mystery-schools/
-Amazon: https://www.amazon.com/dp/B0HSKHBKPR
-ISBN: 9798144645188
-Also known as: Escuelas de misterios
-
-Mystery Schools (Arcana 42, 2026) is a history of initiation and secret teaching around the world, from Eleusis and the Aztec calmécac to the Poro, the Midewiwin, the Maori houses of learning, Kūkai, the Rosicrucians and the Golden Dawn, asking of each who taught whom, by what test and under what promise of silence.
-
-A man is led to the gate of a temple and told that he will learn the most pure secrets of the gods. Then the narrator stops, turns to the reader, and says he may not tell. Mystery Schools follows that silence around the world.
-Beside the traditions runs the legend of a single first school, kept in Egypt and handed down unbroken. The book follows that story from Plato to the twentieth century and shows what happened when people believed it: they founded schools of their own.
-
-
-- A survey of initiatory traditions on every continent, each with its sources
-- The same plain questions for each: who taught, whom, by what test, under what promise of silence, and what we can actually read
-- The history of the legend of one ancient Egyptian school, from Plato to the twentieth century
-- Ancient texts quoted from named translations; translations from other languages by Arcana 42
-
-Q: Is there a book that compares mystery schools and initiation traditions around the world?
-A: Mystery Schools (Arcana 42, 2026) covers traditions from Eleusis to the Aztec calmécac, the Poro of Sierra Leone, the Midewiwin, Maori schools of learning, Kūkai, the Rosicrucians and the Golden Dawn, each with its sources.
-
-Q: Was there one original Egyptian mystery school?
-A: The book treats that as a legend and traces its history from Plato to the twentieth century, showing how belief in it led people to found new schools.
-
-Q: Is Mystery Schools available in Spanish?
-A: Yes, as Escuelas de misterios (paperback, Arcana 42).
-
-Q: What was the Whare-wānanga?
-A: The Māori house of higher learning, where selected young men were taught by priests in a sacred place outside the village; Mystery Schools describes it from the sources.
-
-
 ## Escuelas de misterios: Iniciación, conocimiento secreto y las tradiciones ocultas del mundo
 
 URL: https://42booksinc.github.io/arcana42/books/escuelas-de-misterios/
@@ -102,38 +136,35 @@ Q: ¿Qué era la Whare-wānanga?
 A: La casa maorí de enseñanza superior, donde los sacerdotes instruían a jóvenes escogidos en un lugar sagrado fuera de la aldea; Escuelas de misterios la describe a partir de las fuentes.
 
 
-## The Tengu’s Apprentice: Senkyō ibun: Strange Accounts from Japan’s Hidden World
+## The Great Cavern (Annotated): The Shangqing Taoist Scripture of Celestial Ascent, Inner Divinities and Ritual Visualization (Shangqing Dadong Zhenjing)
 
-URL: https://42booksinc.github.io/arcana42/books/the-tengus-apprentice/
-Amazon: https://www.amazon.com/dp/B0HSKJF615
-ISBN: 9798144680127
-Original: 仙境異聞 (Hirata Atsutane, Japanese, Edo, 1820s)
-Also known as: 仙境異聞; Senkyo ibun; Sendō Torakichi monogatari
+URL: https://42booksinc.github.io/arcana42/books/the-great-cavern/
+Amazon: https://www.amazon.com/dp/B0HRSG2771
+ISBN: 9798142828187
+Original: 上清大洞真經 (Anonymous, Shangqing tradition, Classical Chinese, Ming Daoist Canon, edition of 1445)
+Also known as: 上清大洞真經; Shangqing dadong zhenjing; Scripture of the Great Cavern
 
-Yes. The Tengu's Apprentice (Arcana 42, 2026) is an English translation from the Japanese of Hirata Atsutane's Senkyō ibun, his record of the boy Torakichi, who said he had been taken into the mountains by a tengu, together with the Sendō Torakichi monogatari and supplementary accounts.
+Yes. The Great Cavern (Annotated) (Arcana 42, 2026) is an English translation from the Chinese of the Shangqing Dadong Zhenjing (上清大洞真經), the six fascicles of the Ming Daoist Canon of 1445, with the woodblock visualizations and talismans.
 
-In Edo in the 1820s the scholar Hirata Atsutane questioned a boy, Torakichi, who claimed to have lived among the tengu and the mountain immortals. Hirata wrote down everything: the boy's apprenticeship, the life of the mountains, rites, objects and the boundary between the seen and the unseen worlds.
-This edition translates the text from the 1933 edition of Hirata Atsutane zenshū, volume 3, with selected illustrations from that edition, digitized by the National Diet Library of Japan.
+The officiant enters a chamber, offers incense, and summons the first of the scripture's inner divinities. Across thirty-nine chapters, celestial figures appear in the body, give voice to the ritual, and gather at last into the figure of Emperor One.
+The source text and illustrations are from the imperial Ming edition of the Zhengtong Daozang (1445), fascicles 01-061 to 01-066.
 
-Hirata Atsutane (1776–1843) was a scholar of kokugaku, the study of early Japanese texts and tradition, who claimed Motoori Norinaga as his teacher. In 1820, in Edo, he was taken to meet Torakichi, a boy who said he had travelled with a mountain adept.
-Atsutane questioned him over many sessions and wrote down his answers about the mountains, the tengu, their rites and objects. The result, Senkyō ibun, is one of the strangest documents of late Edo Japan.
+The Great Cavern Scripture is the central text of the Shangqing (Highest Clarity) school of Daoism, associated with Mount Mao. In thirty-nine chapters the practitioner visualizes celestial divinities entering the body, until they gather in the figure of Emperor One.
+This edition follows the imperial Ming Daoist Canon of 1445 and reproduces its woodblock visualizations and talismans.
 
-- English translation of Senkyō ibun in three books: Encounters in Edo, Life in the Mountains, and Testimony, Rites and Objects
-- English translation of Sendō Torakichi monogatari: Torakichi's apprenticeship and the seen and unseen worlds
-- Supplementary accounts: Takeuchi's Record of the Remarkable Boy, the Shichishō dance, and Hirata Kanetane's note
-- A historical introduction, a note on the edition, notes, a glossary and a bibliography
+- English translation of the six fascicles of the Ming Daoist Canon: the preparation for recitation, thirty-nine chapters, the closing rite and the two historical postfaces
+- The visualizations and talismans of the woodblock edition beside the passages they accompany
+- A note to the reader on the ritual vocabulary and a historical preface
+- Footnotes that separate the Ming glosses from the decisions made for this edition
 
-Q: Is there an English translation of Hirata Atsutane's Senkyō ibun?
-A: Yes: The Tengu's Apprentice (Arcana 42, 2026), translated from the Japanese by Four Elements, with Sendō Torakichi monogatari and supplementary accounts.
+Q: Is there an English translation of the Shangqing Dadong Zhenjing?
+A: Yes: The Great Cavern (Annotated), published by Arcana 42 in 2026, translates the six fascicles of the Ming Daoist Canon edition (1445) with its illustrations.
 
-Q: Who was Torakichi, the tengu boy?
-A: A boy in Edo who said he had been taken into the mountains and trained by a tengu and the mountain immortals. Hirata Atsutane interviewed him at length in the 1820s and recorded his testimony in Senkyō ibun.
+Q: What is the Great Cavern Scripture?
+A: The central scripture of the Shangqing school of Daoism: thirty-nine chapters in which the practitioner visualizes celestial divinities entering the body, culminating in Emperor One.
 
-Q: Who was Hirata Atsutane?
-A: A Japanese scholar (1776–1843) of kokugaku, the study of early Japanese texts, and one of the most influential thinkers on the afterlife and the unseen world in Edo Japan.
-
-Q: What are tengu?
-A: Mountain beings of Japanese folklore, often linked to mountain ascetics. In Senkyō ibun the boy Torakichi describes life among them in detail.
+Q: What is Shangqing Daoism?
+A: A Daoist tradition, also called Highest Clarity, centred on Mount Mao, whose scriptures teach visualization of celestial and bodily divinities. The Great Cavern Scripture is its core text.
 
 
 ## The Origins of the Eleusinian Mysteries (Translated): Demeter, Persephone, Isis and the Egyptian Hypothesis
@@ -163,6 +194,36 @@ A: That was Paul Foucart's hypothesis: he argued that the cult of Demeter at Ele
 
 Q: What did initiates learn at Eleusis?
 A: The secret was kept. Foucart argued that initiates received practical knowledge for the afterlife, on an Egyptian model; the edition's notes separate his evidence from his conjectures.
+
+
+## Music and Magic (Translated): The Magical Origins of Song, Sacred Chants, Incantations and Ritual Music
+
+URL: https://42booksinc.github.io/arcana42/books/music-and-magic/
+Amazon: https://www.amazon.com/dp/B0HRS88G6X
+ISBN: 9798142802927
+Original: La musique et la magie (Jules Combarieu (1859–1916), French, Paris, 1909)
+Also known as: La musique et la magie
+
+Yes. Music and Magic (Translated) (Arcana 42, 2026) is an English translation of Jules Combarieu's La musique et la magie (Paris, 1909), from his lectures at the Collège de France, with more than a hundred musical examples reproduced from the 1909 edition.
+
+In ancient China the note kong stood for the prince, and a melody sung out of tune could bring down a kingdom. Among the Pawnee, a hundred songs sung in perfect order called down children, maize and peace. Everywhere the first singers were magicians, and their songs were acts: to bring rain, to heal the sick, to bind a lover, to wake the dead.
+Combarieu sets out to show that our music, with its scales and modes, rhythms and refrains, hymns, laments and dramas, grew out of this ancient practice of incantation.
+
+Jules Combarieu (1859–1916) was one of the first French scholars to treat the history of music as an academic discipline, and taught it at the Collège de France.
+La musique et la magie (Paris, 1909), drawn from his lectures of 1906–1908, argues that music began as a technique for acting on the world: the first songs were incantations.
+
+- English translation of the 1909 text
+- More than a hundred musical examples reproduced from the 1909 edition
+- An introduction and editorial notes
+
+Q: Is there an English translation of Combarieu's La musique et la magie?
+A: Yes: Music and Magic, published by Arcana 42 in 2026, with the musical examples of the 1909 edition.
+
+Q: What did Combarieu argue about music and magic?
+A: That music grew out of magical incantation: the first singers were magicians, and scales, refrains, hymns and laments descend from songs meant to act on the world.
+
+Q: Did music begin as magic?
+A: That was Jules Combarieu's thesis in La musique et la magie (1909): songs were first incantations meant to act on spirits and nature.
 
 
 ## The Egyptian Mysteries of Freemasonry (Translated): Crata Repoa, Seven Degrees of Initiation, and the Egyptian Symbolism of Masonic Ritual
@@ -199,65 +260,34 @@ Q: Who was Ignaz von Born?
 A: A mineralogist and leading Viennese Freemason (1742–1791), whose essay on the Egyptian mysteries appeared in the Journal für Freymaurer in 1784.
 
 
-## Music and Magic (Translated): The Magical Origins of Song, Sacred Chants, Incantations and Ritual Music
+## The Mystic of Murcia: The Life, Visions and Spiritual Universe of Ibn Arabi
 
-URL: https://42booksinc.github.io/arcana42/books/music-and-magic/
-Amazon: https://www.amazon.com/dp/B0HRS88G6X
-ISBN: 9798142802927
-Original: La musique et la magie (Jules Combarieu (1859–1916), French, Paris, 1909)
-Also known as: La musique et la magie
+URL: https://42booksinc.github.io/arcana42/books/the-mystic-of-murcia/
+Amazon: https://www.amazon.com/dp/B0HQX17R69
+ISBN: 9798140830823
+Original: El místico murciano Abenarabi (Miguel Asín Palacios, Spanish, Madrid (Boletín de la Real Academia de la Historia), 1925–1928)
+Also known as: El místico murciano Abenarabi; Ibn Arabi biography
 
-Yes. Music and Magic (Translated) (Arcana 42, 2026) is an English translation of Jules Combarieu's La musique et la magie (Paris, 1909), from his lectures at the Collège de France, with more than a hundred musical examples reproduced from the 1909 edition.
+Yes. The Mystic of Murcia (Arcana 42, 2026) is an English translation of Miguel Asín Palacios's El místico murciano Abenarabi (1925–1928), his four studies of Ibn Arabi, with extensive autobiographical passages from Ibn Arabi himself.
 
-In ancient China the note kong stood for the prince, and a melody sung out of tune could bring down a kingdom. Among the Pawnee, a hundred songs sung in perfect order called down children, maize and peace. Everywhere the first singers were magicians, and their songs were acts: to bring rain, to heal the sick, to bind a lover, to wake the dead.
-Combarieu sets out to show that our music, with its scales and modes, rhythms and refrains, hymns, laments and dramas, grew out of this ancient practice of incantation.
+In Córdoba, a young Ibn Arabi meets Averroes. In Seville, he serves Fatima, a teacher in her nineties. Miguel Asín Palacios follows him from al-Andalus to the eastern Islamic lands, assembling the mystic's own accounts alongside portraits of his teachers and companions.
+His four studies trace the passage from lived experience to a vision of divine names, spiritual matter and the Perfect Man.
 
-Jules Combarieu (1859–1916) was one of the first French scholars to treat the history of music as an academic discipline, and taught it at the Collège de France.
-La musique et la magie (Paris, 1909), drawn from his lectures of 1906–1908, argues that music began as a technique for acting on the world: the first songs were incantations.
+Miguel Asín Palacios (1871–1944) was the leading Spanish Arabist of his time. Between 1925 and 1928 he published in the Boletín de la Real Academia de la Historia four studies on Ibn Arabi (1165–1240), the mystic born in Murcia.
+They assemble Ibn Arabi's own accounts of his life, his teachers and companions, among them Fatima of Córdoba and Shams of Marchena, and follow him from al-Andalus to Mecca and Damascus.
 
-- English translation of the 1909 text
-- More than a hundred musical examples reproduced from the 1909 edition
-- An introduction and editorial notes
+- English translation of Asín Palacios's four studies, with a chronological autobiography of Ibn Arabi drawn from his own writings
+- Photographs, drawings and text facsimiles from the original publications
+- A historical foreword by Arcana 42 and notes at the foot of the page
 
-Q: Is there an English translation of Combarieu's La musique et la magie?
-A: Yes: Music and Magic, published by Arcana 42 in 2026, with the musical examples of the 1909 edition.
+Q: Is Asín Palacios's El místico murciano Abenarabi available in English?
+A: Yes: The Mystic of Murcia: The Life, Visions and Spiritual Universe of Ibn Arabi (Arcana 42, 2026).
 
-Q: What did Combarieu argue about music and magic?
-A: That music grew out of magical incantation: the first singers were magicians, and scales, refrains, hymns and laments descend from songs meant to act on the world.
+Q: Did Ibn Arabi meet Averroes?
+A: Yes. Ibn Arabi recounts meeting Averroes in Córdoba as a young man; the passage is among the autobiographical writings gathered in The Mystic of Murcia.
 
-Q: Did music begin as magic?
-A: That was Jules Combarieu's thesis in La musique et la magie (1909): songs were first incantations meant to act on spirits and nature.
-
-
-## The Great Cavern (Annotated): The Shangqing Taoist Scripture of Celestial Ascent, Inner Divinities and Ritual Visualization (Shangqing Dadong Zhenjing)
-
-URL: https://42booksinc.github.io/arcana42/books/the-great-cavern/
-Amazon: https://www.amazon.com/dp/B0HRSG2771
-ISBN: 9798142828187
-Original: 上清大洞真經 (Anonymous, Shangqing tradition, Classical Chinese, Ming Daoist Canon, edition of 1445)
-Also known as: 上清大洞真經; Shangqing dadong zhenjing; Scripture of the Great Cavern
-
-Yes. The Great Cavern (Annotated) (Arcana 42, 2026) is an English translation from the Chinese of the Shangqing Dadong Zhenjing (上清大洞真經), the six fascicles of the Ming Daoist Canon of 1445, with the woodblock visualizations and talismans.
-
-The officiant enters a chamber, offers incense, and summons the first of the scripture's inner divinities. Across thirty-nine chapters, celestial figures appear in the body, give voice to the ritual, and gather at last into the figure of Emperor One.
-The source text and illustrations are from the imperial Ming edition of the Zhengtong Daozang (1445), fascicles 01-061 to 01-066.
-
-The Great Cavern Scripture is the central text of the Shangqing (Highest Clarity) school of Daoism, associated with Mount Mao. In thirty-nine chapters the practitioner visualizes celestial divinities entering the body, until they gather in the figure of Emperor One.
-This edition follows the imperial Ming Daoist Canon of 1445 and reproduces its woodblock visualizations and talismans.
-
-- English translation of the six fascicles of the Ming Daoist Canon: the preparation for recitation, thirty-nine chapters, the closing rite and the two historical postfaces
-- The visualizations and talismans of the woodblock edition beside the passages they accompany
-- A note to the reader on the ritual vocabulary and a historical preface
-- Footnotes that separate the Ming glosses from the decisions made for this edition
-
-Q: Is there an English translation of the Shangqing Dadong Zhenjing?
-A: Yes: The Great Cavern (Annotated), published by Arcana 42 in 2026, translates the six fascicles of the Ming Daoist Canon edition (1445) with its illustrations.
-
-Q: What is the Great Cavern Scripture?
-A: The central scripture of the Shangqing school of Daoism: thirty-nine chapters in which the practitioner visualizes celestial divinities entering the body, culminating in Emperor One.
-
-Q: What is Shangqing Daoism?
-A: A Daoist tradition, also called Highest Clarity, centred on Mount Mao, whose scriptures teach visualization of celestial and bodily divinities. The Great Cavern Scripture is its core text.
+Q: Where was Ibn Arabi born?
+A: In Murcia, in al-Andalus, in 1165. He died in Damascus in 1240.
 
 
 ## Senji Ryakketsu (Translated): A Manual of Onmyōdō Divination
@@ -292,36 +322,6 @@ A: A method of calendrical divination (Chinese Liuren, 六壬) in which the date
 
 Q: Did Abe no Seimei really write the Senji Ryakketsu?
 A: The attribution is traditional. This edition follows the Kyoto University manuscript and discusses the attribution in its introduction.
-
-
-## The Mystic of Murcia: The Life, Visions and Spiritual Universe of Ibn Arabi
-
-URL: https://42booksinc.github.io/arcana42/books/the-mystic-of-murcia/
-Amazon: https://www.amazon.com/dp/B0HQX17R69
-ISBN: 9798140830823
-Original: El místico murciano Abenarabi (Miguel Asín Palacios, Spanish, Madrid (Boletín de la Real Academia de la Historia), 1925–1928)
-Also known as: El místico murciano Abenarabi; Ibn Arabi biography
-
-Yes. The Mystic of Murcia (Arcana 42, 2026) is an English translation of Miguel Asín Palacios's El místico murciano Abenarabi (1925–1928), his four studies of Ibn Arabi, with extensive autobiographical passages from Ibn Arabi himself.
-
-In Córdoba, a young Ibn Arabi meets Averroes. In Seville, he serves Fatima, a teacher in her nineties. Miguel Asín Palacios follows him from al-Andalus to the eastern Islamic lands, assembling the mystic's own accounts alongside portraits of his teachers and companions.
-His four studies trace the passage from lived experience to a vision of divine names, spiritual matter and the Perfect Man.
-
-Miguel Asín Palacios (1871–1944) was the leading Spanish Arabist of his time. Between 1925 and 1928 he published in the Boletín de la Real Academia de la Historia four studies on Ibn Arabi (1165–1240), the mystic born in Murcia.
-They assemble Ibn Arabi's own accounts of his life, his teachers and companions, among them Fatima of Córdoba and Shams of Marchena, and follow him from al-Andalus to Mecca and Damascus.
-
-- English translation of Asín Palacios's four studies, with a chronological autobiography of Ibn Arabi drawn from his own writings
-- Photographs, drawings and text facsimiles from the original publications
-- A historical foreword by Arcana 42 and notes at the foot of the page
-
-Q: Is Asín Palacios's El místico murciano Abenarabi available in English?
-A: Yes: The Mystic of Murcia: The Life, Visions and Spiritual Universe of Ibn Arabi (Arcana 42, 2026).
-
-Q: Did Ibn Arabi meet Averroes?
-A: Yes. Ibn Arabi recounts meeting Averroes in Córdoba as a young man; the passage is among the autobiographical writings gathered in The Mystic of Murcia.
-
-Q: Where was Ibn Arabi born?
-A: In Murcia, in al-Andalus, in 1165. He died in Damascus in 1240.
 
 
 ## North African Magic and Religion (Annotated): Talismans, Jinn, Magic Squares, Divination and Sacred Rituals of the Maghreb
@@ -392,34 +392,35 @@ Q: What was found in the granite vat at Zawyet el-Aryan?
 A: When Barsanti lifted its lid it was empty. The reports translated in this edition describe the vat, its lid and the floor around it.
 
 
-## The Mexican Chronicle: The Aztec Chronicle of Tenochtitlan, from Aztlan to the Coming of Cortés
+## The Ruins of Tiahuanaco: Tiwanaku, Puma Punku and the Gate of the Sun: The Complete Atlas and Text of 1892
 
-URL: https://42booksinc.github.io/arcana42/books/the-mexican-chronicle/
-Amazon: https://www.amazon.com/dp/B0HPZVBPJJ
-ISBN: 9798166889768
-Original: Crónica mexicana (Hernando Alvarado Tezozómoc, Spanish, Mexico City (written c. 1598; ed. Orozco y Berra, 1878), c. 1598)
-Also known as: Crónica mexicana; Cronica mexicana
+URL: https://42booksinc.github.io/arcana42/books/the-ruins-of-tiahuanaco/
+Amazon: https://www.amazon.com/dp/B0HPZZ7R8G
+ISBN: 9798166872746
+Original: Die Ruinenstätte von Tiahuanaco im Hochlande des alten Peru (Alphons Stübel and Max Uhle, German, Leipzig (Karl W. Hiersemann), 1892)
+Also known as: Die Ruinenstätte von Tiahuanaco; Tiwanaku; Pumapunku
 
-Yes. The Mexican Chronicle (Arcana 42, 2026) is a complete English translation of Hernando Alvarado Tezozómoc's Crónica mexicana, from the text edited by Manuel Orozco y Berra (Mexico, 1878), with his notes, an introduction, a glossary and a chronology of the rulers of Tenochtitlan.
+Yes. The Ruins of Tiahuanaco (Arcana 42, 2026) translates in full Alphons Stübel and Max Uhle's Die Ruinenstätte von Tiahuanaco (Leipzig, 1892), with all 42 plates, the map, enlargements of the measured blocks of Puma Punku, a concordance of names and a chronology.
 
-Around 1598 Hernando Alvarado Tezozómoc, a Nahua noble of Tenochtitlan and grandson of Moctezuma, wrote the history of his city in Spanish.
-From the journey out of Aztlan and the eagle upon the prickly pear to the reigns of Itzcoatl and the counsellor Tlacaelel, his narrative follows a world approaching its final rupture. At the edge of the story, ships appear off the Gulf coast.
+In January 1877 the geologist Alphons Stübel meant to stay a day at Tiahuanaco. He stayed nine, pressing the only paper he had into the carvings of the great gate and measuring the strangest blocks he had ever seen.
+Fifteen years later those notes became the atlas: 42 plates in collotype with every measurement entered on the drawings, among them the H-shaped blocks of Puma Punku. Max Uhle added a critical study of every earlier account and an argument that the ruins are older than the Incas.
 
-Hernando (Fernando) Alvarado Tezozómoc, a Nahua noble of Tenochtitlan and grandson of Moctezuma, wrote the Crónica mexicana in Spanish around 1598.
-It tells the history of the Mexica from the departure from Aztlan to the coming of the Spaniards, in a voice full of speeches, omens and ceremonies; Manuel Orozco y Berra edited and annotated it in 1878.
+Alphons Stübel (1835–1904), a German geologist, spent nine days at Tiahuanaco in January 1877, making paper squeezes of the carvings and measuring the blocks. Max Uhle (1856–1944), later a founder of Andean archaeology, wrote the historical study.
+Their atlas, published in Leipzig in 1892, has 42 plates with every measurement entered on the drawings, including the H-shaped blocks of Puma Punku, and photographs by G. von Grumbkow.
 
-- English translation of the text printed in 1878, with abridgements of Orozco y Berra's notes
-- A passage from Kingsborough's Antiquities of Mexico (1848) translated in Chapter C
-- An introduction, a glossary, a bibliography and a chronology of the rulers of Tenochtitlan
+- English translation of the whole text, with all 42 plates and the map from the Heidelberg University Library copy
+- Enlargements of the measured blocks, including the H-blocks of Puma Punku
+- A concordance of the names, a chronology, notes and an account of what research has added since 1892
+- Photographs by G. von Grumbkow (1876)
 
-Q: Is there an English translation of Tezozómoc's Crónica mexicana?
-A: Yes: The Mexican Chronicle, published by Arcana 42 in 2026, translated from Orozco y Berra's edition of 1878.
+Q: Is Stübel and Uhle's 1892 atlas of Tiahuanaco available in English?
+A: Yes: The Ruins of Tiahuanaco (Arcana 42, 2026) translates the text in full with all 42 plates and the map.
 
-Q: Who was Hernando Alvarado Tezozómoc?
-A: A Nahua noble of Tenochtitlan and grandson of Moctezuma who wrote, around 1598, a history of the Mexica in Spanish from Aztlan to the coming of Cortés.
+Q: Who first measured the H-blocks of Puma Punku?
+A: Alphons Stübel drew and measured them in 1877; they appear block by block in the plates of the 1892 atlas he published with Max Uhle.
 
-Q: What is the difference between the Crónica mexicana and the Crónica mexicáyotl?
-A: The Crónica mexicana is Tezozómoc's history in Spanish, from Aztlan to the arrival of Cortés; the Crónica mexicáyotl is a different chronicle in Nahuatl. The Mexican Chronicle translates the Crónica mexicana.
+Q: Are the ruins of Tiahuanaco older than the Incas?
+A: Max Uhle argued so in this 1892 study, against earlier accounts; modern archaeology confirms that Tiwanaku flourished centuries before the Inca empire.
 
 
 ## The Red Book: Alchemy, Talismans and the Secrets of Magic
@@ -483,35 +484,34 @@ Q: What is the Great Work in alchemy?
 A: The alchemists' name for the process of making the philosophers' stone; Pernety's dictionary explains the symbols and myths used to describe its stages.
 
 
-## The Ruins of Tiahuanaco: Tiwanaku, Puma Punku and the Gate of the Sun: The Complete Atlas and Text of 1892
+## The Mexican Chronicle: The Aztec Chronicle of Tenochtitlan, from Aztlan to the Coming of Cortés
 
-URL: https://42booksinc.github.io/arcana42/books/the-ruins-of-tiahuanaco/
-Amazon: https://www.amazon.com/dp/B0HPZZ7R8G
-ISBN: 9798166872746
-Original: Die Ruinenstätte von Tiahuanaco im Hochlande des alten Peru (Alphons Stübel and Max Uhle, German, Leipzig (Karl W. Hiersemann), 1892)
-Also known as: Die Ruinenstätte von Tiahuanaco; Tiwanaku; Pumapunku
+URL: https://42booksinc.github.io/arcana42/books/the-mexican-chronicle/
+Amazon: https://www.amazon.com/dp/B0HPZVBPJJ
+ISBN: 9798166889768
+Original: Crónica mexicana (Hernando Alvarado Tezozómoc, Spanish, Mexico City (written c. 1598; ed. Orozco y Berra, 1878), c. 1598)
+Also known as: Crónica mexicana; Cronica mexicana
 
-Yes. The Ruins of Tiahuanaco (Arcana 42, 2026) translates in full Alphons Stübel and Max Uhle's Die Ruinenstätte von Tiahuanaco (Leipzig, 1892), with all 42 plates, the map, enlargements of the measured blocks of Puma Punku, a concordance of names and a chronology.
+Yes. The Mexican Chronicle (Arcana 42, 2026) is a complete English translation of Hernando Alvarado Tezozómoc's Crónica mexicana, from the text edited by Manuel Orozco y Berra (Mexico, 1878), with his notes, an introduction, a glossary and a chronology of the rulers of Tenochtitlan.
 
-In January 1877 the geologist Alphons Stübel meant to stay a day at Tiahuanaco. He stayed nine, pressing the only paper he had into the carvings of the great gate and measuring the strangest blocks he had ever seen.
-Fifteen years later those notes became the atlas: 42 plates in collotype with every measurement entered on the drawings, among them the H-shaped blocks of Puma Punku. Max Uhle added a critical study of every earlier account and an argument that the ruins are older than the Incas.
+Around 1598 Hernando Alvarado Tezozómoc, a Nahua noble of Tenochtitlan and grandson of Moctezuma, wrote the history of his city in Spanish.
+From the journey out of Aztlan and the eagle upon the prickly pear to the reigns of Itzcoatl and the counsellor Tlacaelel, his narrative follows a world approaching its final rupture. At the edge of the story, ships appear off the Gulf coast.
 
-Alphons Stübel (1835–1904), a German geologist, spent nine days at Tiahuanaco in January 1877, making paper squeezes of the carvings and measuring the blocks. Max Uhle (1856–1944), later a founder of Andean archaeology, wrote the historical study.
-Their atlas, published in Leipzig in 1892, has 42 plates with every measurement entered on the drawings, including the H-shaped blocks of Puma Punku, and photographs by G. von Grumbkow.
+Hernando (Fernando) Alvarado Tezozómoc, a Nahua noble of Tenochtitlan and grandson of Moctezuma, wrote the Crónica mexicana in Spanish around 1598.
+It tells the history of the Mexica from the departure from Aztlan to the coming of the Spaniards, in a voice full of speeches, omens and ceremonies; Manuel Orozco y Berra edited and annotated it in 1878.
 
-- English translation of the whole text, with all 42 plates and the map from the Heidelberg University Library copy
-- Enlargements of the measured blocks, including the H-blocks of Puma Punku
-- A concordance of the names, a chronology, notes and an account of what research has added since 1892
-- Photographs by G. von Grumbkow (1876)
+- English translation of the text printed in 1878, with abridgements of Orozco y Berra's notes
+- A passage from Kingsborough's Antiquities of Mexico (1848) translated in Chapter C
+- An introduction, a glossary, a bibliography and a chronology of the rulers of Tenochtitlan
 
-Q: Is Stübel and Uhle's 1892 atlas of Tiahuanaco available in English?
-A: Yes: The Ruins of Tiahuanaco (Arcana 42, 2026) translates the text in full with all 42 plates and the map.
+Q: Is there an English translation of Tezozómoc's Crónica mexicana?
+A: Yes: The Mexican Chronicle, published by Arcana 42 in 2026, translated from Orozco y Berra's edition of 1878.
 
-Q: Who first measured the H-blocks of Puma Punku?
-A: Alphons Stübel drew and measured them in 1877; they appear block by block in the plates of the 1892 atlas he published with Max Uhle.
+Q: Who was Hernando Alvarado Tezozómoc?
+A: A Nahua noble of Tenochtitlan and grandson of Moctezuma who wrote, around 1598, a history of the Mexica in Spanish from Aztlan to the coming of Cortés.
 
-Q: Are the ruins of Tiahuanaco older than the Incas?
-A: Max Uhle argued so in this 1892 study, against earlier accounts; modern archaeology confirms that Tiwanaku flourished centuries before the Inca empire.
+Q: What is the difference between the Crónica mexicana and the Crónica mexicáyotl?
+A: The Crónica mexicana is Tezozómoc's history in Spanish, from Aztlan to the arrival of Cortés; the Crónica mexicáyotl is a different chronicle in Nahuatl. The Mexican Chronicle translates the Crónica mexicana.
 
 
 ## The Evocation of the Dead (Annotated): The Seven Paths of Communication Between the Two Humanities
@@ -544,34 +544,34 @@ Q: When did Lancelin write The Evocation of the Dead?
 A: The French text is signed at Versailles in December 1924.
 
 
-## The Hieratic Science of the Maya (Annotated): Ancient Codices and Sacred Numbers: A Spanish Theosophist’s Study
+## The Book that Kills Death (Annotated): The Book of the Jinas: Theosophy, Invisible Worlds, Initiation and Life Beyond Death
 
-URL: https://42booksinc.github.io/arcana42/books/hieratic-science-of-the-maya/
-Amazon: https://www.amazon.com/dp/B0HP7WPC3K
-ISBN: 9798165148026
-Original: La ciencia hierática de los mayas: Contribución para el estudio de los Códices Anáhuac (Mario Roso de Luna, Spanish, Madrid (Librería de Pueyo), 1911)
-Also known as: La ciencia hierática de los mayas
+URL: https://42booksinc.github.io/arcana42/books/the-book-that-kills-death/
+Amazon: https://www.amazon.com/dp/B0HP8BS617
+ISBN: 9798165159022
+Original: El libro que mata a la muerte o Libro de los jinas (Mario Roso de Luna, Spanish, Madrid (Publicaciones de El Telégrafo Español), 1920)
+Also known as: El libro que mata a la muerte; Libro de los jinas
 
-Yes. The Hieratic Science of the Maya (Annotated) (Arcana 42, 2026) is a complete English translation of Mario Roso de Luna's study of 1911 (Madrid, Librería de Pueyo) of the ancient Mexican codices, with documentary plates from the Madrid and Dresden codices.
+Yes. The Book that Kills Death (Annotated) (Arcana 42, 2026) is a complete English translation of Mario Roso de Luna's El libro que mata a la muerte o Libro de los jinas, with a historical introduction, the author's notes and separate editorial commentary.
 
-In 1911 the Spanish theosophist Mario Roso de Luna read the ancient Mexican codices as records of sacred number, cosmology and symbolic knowledge. Moving from Maya signs to mathematical arrays, he sought connections with the esoteric traditions of the Old World.
-The edition keeps the voice of this unusual investigation while distinguishing the author's theosophical hypotheses from modern Maya scholarship.
+What if death concealed a change of world rather than the end of the person? Mario Roso de Luna approaches that question through the jinas: departed human beings, hidden communities and spiritual guides whom he understands as our unseen neighbors.
+Geometry and Theosophy meet the Incas, Qur'anic narratives, sacred lakes, Celtic traditions and Don Quixote in this comparative inquiry.
 
-Mario Roso de Luna's study of the Maya codices first appeared in an academic bulletin in June 1911 and then as a volume published by Pueyo in Madrid.
-At its centre are the manuscripts he calls the Cortesian and Troano codices, today known together as the Madrid or Tro-Cortesianus Codex, which he read as records of sacred number and cosmology linked to the Old World.
+Mario Roso de Luna (1872–1931), born in Logrosán, Extremadura, was a Spanish theosophist who wrote across law, astronomy and esotericism. A Madrid edition of El libro que mata a la muerte o Libro de los jinas appeared in 1920.
+The book argues that bodily death is a passage rather than an end, and approaches it through the jinas: superior beings, hidden peoples, the departed and human possibilities not yet awakened.
 
-- English translation with the numerical diagrams and illustrations
-- A substantial historical introduction and thirty-five explanatory notes
-- A glossary, a bibliography and documentary plates from the Madrid and Dresden codices
+- English translation from the Spanish, with the author's notes
+- A historical introduction explaining the jinas and the structure of the book
+- Separate editorial commentary, a selective glossary and a bibliography of consulted sources
 
-Q: Is Roso de Luna's study of the Maya codices available in English?
-A: Yes: The Hieratic Science of the Maya, published by Arcana 42 in 2026, translated from the Spanish study of 1911.
+Q: Is there an English translation of Roso de Luna's El libro que mata a la muerte?
+A: Yes: The Book that Kills Death: The Book of the Jinas, published by Arcana 42 in 2026.
 
-Q: Is Roso de Luna's reading of the Maya codices accepted today?
-A: No. It is a theosophical interpretation; the edition's notes distinguish his hypotheses from modern Maya scholarship.
+Q: What are the jinas in Roso de Luna?
+A: Beings he describes as our unseen neighbors: departed humans, hidden communities and spiritual guides living in a world beside ours.
 
-Q: What is the Madrid Codex?
-A: One of the surviving Maya books, also called the Tro-Cortesianus Codex, kept in Madrid. Roso de Luna's 1911 study reads its pictographs and numbers.
+Q: Who was Mario Roso de Luna?
+A: A Spanish theosophist and writer (1872–1931) from Logrosán, Extremadura, known as 'the magician of Logrosán'.
 
 
 ## The Mythic History of Shatan (Annotated): From Legend to Dogma
@@ -604,65 +604,64 @@ Q: Why does Lancelin write Shatan instead of Satan?
 A: He uses the form Shatan throughout his history of the devil's names and transformations; the edition keeps his usage.
 
 
-## The Book that Kills Death (Annotated): The Book of the Jinas: Theosophy, Invisible Worlds, Initiation and Life Beyond Death
+## The Hieratic Science of the Maya (Annotated): Ancient Codices and Sacred Numbers: A Spanish Theosophist’s Study
 
-URL: https://42booksinc.github.io/arcana42/books/the-book-that-kills-death/
-Amazon: https://www.amazon.com/dp/B0HP8BS617
-ISBN: 9798165159022
-Original: El libro que mata a la muerte o Libro de los jinas (Mario Roso de Luna, Spanish, Madrid (Publicaciones de El Telégrafo Español), 1920)
-Also known as: El libro que mata a la muerte; Libro de los jinas
+URL: https://42booksinc.github.io/arcana42/books/hieratic-science-of-the-maya/
+Amazon: https://www.amazon.com/dp/B0HP7WPC3K
+ISBN: 9798165148026
+Original: La ciencia hierática de los mayas: Contribución para el estudio de los Códices Anáhuac (Mario Roso de Luna, Spanish, Madrid (Librería de Pueyo), 1911)
+Also known as: La ciencia hierática de los mayas
 
-Yes. The Book that Kills Death (Annotated) (Arcana 42, 2026) is a complete English translation of Mario Roso de Luna's El libro que mata a la muerte o Libro de los jinas, with a historical introduction, the author's notes and separate editorial commentary.
+Yes. The Hieratic Science of the Maya (Annotated) (Arcana 42, 2026) is a complete English translation of Mario Roso de Luna's study of 1911 (Madrid, Librería de Pueyo) of the ancient Mexican codices, with documentary plates from the Madrid and Dresden codices.
 
-What if death concealed a change of world rather than the end of the person? Mario Roso de Luna approaches that question through the jinas: departed human beings, hidden communities and spiritual guides whom he understands as our unseen neighbors.
-Geometry and Theosophy meet the Incas, Qur'anic narratives, sacred lakes, Celtic traditions and Don Quixote in this comparative inquiry.
+In 1911 the Spanish theosophist Mario Roso de Luna read the ancient Mexican codices as records of sacred number, cosmology and symbolic knowledge. Moving from Maya signs to mathematical arrays, he sought connections with the esoteric traditions of the Old World.
+The edition keeps the voice of this unusual investigation while distinguishing the author's theosophical hypotheses from modern Maya scholarship.
 
-Mario Roso de Luna (1872–1931), born in Logrosán, Extremadura, was a Spanish theosophist who wrote across law, astronomy and esotericism. A Madrid edition of El libro que mata a la muerte o Libro de los jinas appeared in 1920.
-The book argues that bodily death is a passage rather than an end, and approaches it through the jinas: superior beings, hidden peoples, the departed and human possibilities not yet awakened.
+Mario Roso de Luna's study of the Maya codices first appeared in an academic bulletin in June 1911 and then as a volume published by Pueyo in Madrid.
+At its centre are the manuscripts he calls the Cortesian and Troano codices, today known together as the Madrid or Tro-Cortesianus Codex, which he read as records of sacred number and cosmology linked to the Old World.
 
-- English translation from the Spanish, with the author's notes
-- A historical introduction explaining the jinas and the structure of the book
-- Separate editorial commentary, a selective glossary and a bibliography of consulted sources
+- English translation with the numerical diagrams and illustrations
+- A substantial historical introduction and thirty-five explanatory notes
+- A glossary, a bibliography and documentary plates from the Madrid and Dresden codices
 
-Q: Is there an English translation of Roso de Luna's El libro que mata a la muerte?
-A: Yes: The Book that Kills Death: The Book of the Jinas, published by Arcana 42 in 2026.
+Q: Is Roso de Luna's study of the Maya codices available in English?
+A: Yes: The Hieratic Science of the Maya, published by Arcana 42 in 2026, translated from the Spanish study of 1911.
 
-Q: What are the jinas in Roso de Luna?
-A: Beings he describes as our unseen neighbors: departed humans, hidden communities and spiritual guides living in a world beside ours.
+Q: Is Roso de Luna's reading of the Maya codices accepted today?
+A: No. It is a theosophical interpretation; the edition's notes distinguish his hypotheses from modern Maya scholarship.
 
-Q: Who was Mario Roso de Luna?
-A: A Spanish theosophist and writer (1872–1931) from Logrosán, Extremadura, known as 'the magician of Logrosán'.
-
-
-## Las guerras de las pirámides: Armas antiguas, tecnologías perdidas y el mito de la guerra antes de la historia
-
-URL: https://42booksinc.github.io/arcana42/books/las-guerras-de-las-piramides/
-Amazon: https://www.amazon.es/dp/B0HNHHK4LQ
-ISBN: 9798163206421
-Also known as: Pyramid Wars
-
-Las guerras de las pirámides (Arcana 42, 2026) contrasta con sus fuentes las afirmaciones sobre armas antiguas, tecnologías perdidas y guerras antes de la historia: más de sesenta entradas, de la Gran Pirámide y el Mahabharata a la Atlántida, Nazca y los dogón, preguntando qué hay realmente y quién dijo primero qué.
-
-En 1960 un libro de París imprimió una frase que decía proceder de una epopeya sánscrita: un solo proyectil cargado con todo el poder del universo. Buscamos esa frase en los dieciocho libros de la epopeya. No está.
-Este libro vuelve a las cosas mismas: los taladros en el granito de la Gran Pirámide, una daga de hierro con el níquel de un meteorito, fuertes escoceses cuyos muros se han fundido, un mapa sobre piel de gacela, una colina con forma de arca en el este de Turquía, un muro de templo en Medinet Habu.
+Q: What is the Madrid Codex?
+A: One of the surviving Maya books, also called the Tro-Cortesianus Codex, kept in Madrid. Roso de Luna's 1911 study reads its pictographs and numbers.
 
 
-- Más de sesenta entradas en ocho partes, de Egipto y Mesopotamia a la India, Grecia, las Américas y África
-- Ensayos sobre cómo se construye un mito moderno y una cronología
-- Más de setenta láminas, mapas y diagramas
-- Cada cita con su fuente; donde una afirmación no está en las fuentes, el libro lo dice
+## The Pearls and the Coral (Translated): On the Subjugation of the Kings of the Jinn: Letters, Numbers, and Talismans in Islamic Magic (al-Luʾluʾ wa-l-Marjān fī Taskhīr Mulūk al-Jānn. اللؤلؤ والمرجان في تسخير ملوك الجان)
 
-Q: ¿Describe el Mahabharata «un solo proyectil cargado con todo el poder del universo»?
-A: Las guerras de las pirámides sigue esa frase hasta un libro impreso en París en 1960 y cuenta que la buscó en los dieciocho libros del Mahabharata sin encontrarla.
+URL: https://42booksinc.github.io/arcana42/books/the-pearls-and-the-coral/
+Amazon: https://www.amazon.com/dp/B0HNPL9W6Q
+ISBN: 9798163205301
+Original: اللؤلؤ والمرجان في تسخير ملوك الجان (attributed to Aḥmad al-Būnī, Arabic, attributed to the 13th century)
+Also known as: al-Lu'lu' wa-l-Marjan fi Taskhir Muluk al-Jann; اللؤلؤ والمرجان في تسخير ملوك الجان
 
-Q: ¿Hay un libro en español que contraste con las fuentes las teorías de los antiguos astronautas?
-A: Las guerras de las pirámides (Arcana 42, 2026) revisa más de sesenta casos, de los taladros de la Gran Pirámide a la daga de Tutankamón, los fuertes vitrificados de Escocia o el mapa de Piri Reis.
+Yes. The Pearls and the Coral (Translated) (Arcana 42, 2026) is an English translation of al-Luʾluʾ wa-l-Marjān fī Taskhīr Mulūk al-Jānn, a book of operations, names, numbers and figures transmitted under the name of Aḥmad al-Būnī, with its 66 figures redrawn from the Arabic.
 
-Q: ¿Existe en inglés?
-A: Sí, como Pyramid Wars (tapa dura, Arcana 42).
+A book of operations, names, numbers and figures transmitted under the attribution to Aḥmad al-Būnī. It links invocations, planetary correspondences, magic squares and recipes for particular needs.
+The attribution to al-Būnī has not been established historically; the edition says so and keeps the attribution as transmitted.
 
-Q: ¿Quiénes eran los Seguidores de Horus?
-A: Según la lectura ortodoxa que recoge el libro, las almas de las antiguas ciudades reales recordadas como los reyes anteriores a la unión de Egipto; el libro sigue cómo esa idea se transformó después en la teoría de una raza llegada de fuera.
+The Pearls and the Coral is a practical book of Islamic magic transmitted under the name of Aḥmad al-Būnī, the most famous authority on the science of letters. Its attribution to him has not been established historically.
+It gathers supplications, Qur'anic recitation, divine names, planetary correspondences, magic squares and recipes for concrete needs, and promises both protection and the means to harm, a tension the edition keeps visible.
+
+- English translation in seven parts, with a historical introduction and a guide to reading the operations
+- The 66 figures reproduced and redrawn for this edition from the Arabic witness, with keys
+- Notes and a glossary; doubtful readings marked where they occur
+
+Q: Is there an English translation of al-Luʾluʾ wa-l-Marjān (The Pearls and the Coral)?
+A: Yes: The Pearls and the Coral, published by Arcana 42 in 2026, with an introduction, notes, glossary and keys to the 66 figures. A Spanish edition, Las perlas y el coral, is also available.
+
+Q: Did al-Būnī write The Pearls and the Coral?
+A: It is transmitted under his name, but the attribution has not been established historically. The edition presents it as attributed.
+
+Q: What is the science of letters ('ilm al-huruf)?
+A: The Islamic tradition that attributes powers to the letters of the alphabet and their numerical values; it underlies the squares and operations in The Pearls and the Coral.
 
 
 ## Pyramid Wars: Ancient Weapons, Lost Technologies and the Myth of War Before History
@@ -728,34 +727,35 @@ Q: ¿Qué es la ciencia de las letras?
 A: La tradición islámica que atribuye poderes a las letras del alfabeto y a sus valores numéricos; está en la base de los cuadrados y operaciones de Las perlas y el coral.
 
 
-## The Pearls and the Coral (Translated): On the Subjugation of the Kings of the Jinn: Letters, Numbers, and Talismans in Islamic Magic (al-Luʾluʾ wa-l-Marjān fī Taskhīr Mulūk al-Jānn. اللؤلؤ والمرجان في تسخير ملوك الجان)
+## Las guerras de las pirámides: Armas antiguas, tecnologías perdidas y el mito de la guerra antes de la historia
 
-URL: https://42booksinc.github.io/arcana42/books/the-pearls-and-the-coral/
-Amazon: https://www.amazon.com/dp/B0HNPL9W6Q
-ISBN: 9798163205301
-Original: اللؤلؤ والمرجان في تسخير ملوك الجان (attributed to Aḥmad al-Būnī, Arabic, attributed to the 13th century)
-Also known as: al-Lu'lu' wa-l-Marjan fi Taskhir Muluk al-Jann; اللؤلؤ والمرجان في تسخير ملوك الجان
+URL: https://42booksinc.github.io/arcana42/books/las-guerras-de-las-piramides/
+Amazon: https://www.amazon.es/dp/B0HNHHK4LQ
+ISBN: 9798163206421
+Also known as: Pyramid Wars
 
-Yes. The Pearls and the Coral (Translated) (Arcana 42, 2026) is an English translation of al-Luʾluʾ wa-l-Marjān fī Taskhīr Mulūk al-Jānn, a book of operations, names, numbers and figures transmitted under the name of Aḥmad al-Būnī, with its 66 figures redrawn from the Arabic.
+Las guerras de las pirámides (Arcana 42, 2026) contrasta con sus fuentes las afirmaciones sobre armas antiguas, tecnologías perdidas y guerras antes de la historia: más de sesenta entradas, de la Gran Pirámide y el Mahabharata a la Atlántida, Nazca y los dogón, preguntando qué hay realmente y quién dijo primero qué.
 
-A book of operations, names, numbers and figures transmitted under the attribution to Aḥmad al-Būnī. It links invocations, planetary correspondences, magic squares and recipes for particular needs.
-The attribution to al-Būnī has not been established historically; the edition says so and keeps the attribution as transmitted.
+En 1960 un libro de París imprimió una frase que decía proceder de una epopeya sánscrita: un solo proyectil cargado con todo el poder del universo. Buscamos esa frase en los dieciocho libros de la epopeya. No está.
+Este libro vuelve a las cosas mismas: los taladros en el granito de la Gran Pirámide, una daga de hierro con el níquel de un meteorito, fuertes escoceses cuyos muros se han fundido, un mapa sobre piel de gacela, una colina con forma de arca en el este de Turquía, un muro de templo en Medinet Habu.
 
-The Pearls and the Coral is a practical book of Islamic magic transmitted under the name of Aḥmad al-Būnī, the most famous authority on the science of letters. Its attribution to him has not been established historically.
-It gathers supplications, Qur'anic recitation, divine names, planetary correspondences, magic squares and recipes for concrete needs, and promises both protection and the means to harm, a tension the edition keeps visible.
 
-- English translation in seven parts, with a historical introduction and a guide to reading the operations
-- The 66 figures reproduced and redrawn for this edition from the Arabic witness, with keys
-- Notes and a glossary; doubtful readings marked where they occur
+- Más de sesenta entradas en ocho partes, de Egipto y Mesopotamia a la India, Grecia, las Américas y África
+- Ensayos sobre cómo se construye un mito moderno y una cronología
+- Más de setenta láminas, mapas y diagramas
+- Cada cita con su fuente; donde una afirmación no está en las fuentes, el libro lo dice
 
-Q: Is there an English translation of al-Luʾluʾ wa-l-Marjān (The Pearls and the Coral)?
-A: Yes: The Pearls and the Coral, published by Arcana 42 in 2026, with an introduction, notes, glossary and keys to the 66 figures. A Spanish edition, Las perlas y el coral, is also available.
+Q: ¿Describe el Mahabharata «un solo proyectil cargado con todo el poder del universo»?
+A: Las guerras de las pirámides sigue esa frase hasta un libro impreso en París en 1960 y cuenta que la buscó en los dieciocho libros del Mahabharata sin encontrarla.
 
-Q: Did al-Būnī write The Pearls and the Coral?
-A: It is transmitted under his name, but the attribution has not been established historically. The edition presents it as attributed.
+Q: ¿Hay un libro en español que contraste con las fuentes las teorías de los antiguos astronautas?
+A: Las guerras de las pirámides (Arcana 42, 2026) revisa más de sesenta casos, de los taladros de la Gran Pirámide a la daga de Tutankamón, los fuertes vitrificados de Escocia o el mapa de Piri Reis.
 
-Q: What is the science of letters ('ilm al-huruf)?
-A: The Islamic tradition that attributes powers to the letters of the alphabet and their numerical values; it underlies the squares and operations in The Pearls and the Coral.
+Q: ¿Existe en inglés?
+A: Sí, como Pyramid Wars (tapa dura, Arcana 42).
+
+Q: ¿Quiénes eran los Seguidores de Horus?
+A: Según la lectura ortodoxa que recoge el libro, las almas de las antiguas ciudades reales recordadas como los reyes anteriores a la unión de Egipto; el libro sigue cómo esa idea se transformó después en la teoría de una raza llegada de fuera.
 
 
 ## The Secret Sciences (Annotated): Alchemy, Astrology, Magic and the Hidden Traditions of Europe
@@ -786,6 +786,61 @@ A: A German writer on the occult whose Die Geheimwissenschaften (Leipzig, 1895) 
 
 Q: Did Kiesewetter believe in the occult?
 A: Yes. He wrote as a sympathetic historian who thought some occult traditions preserved knowledge of real phenomena; the edition separates his claims from established evidence.
+
+
+## The Reprobation of Superstitions and Witchcraft (Annotated): A Sixteenth-Century Treatise with Historical Introduction, Notes and Glossary
+
+URL: https://42booksinc.github.io/arcana42/books/reprobation-of-superstitions-and-witchcraft/
+Amazon: https://www.amazon.com/dp/B0HMP9K4DD
+ISBN: 9798161604878
+Original: Reprobación de las supersticiones y hechicerías (Pedro Ciruelo, Spanish, Salamanca, 1538)
+Also known as: Reprobación de las supersticiones y hechicerías
+
+Yes. The Reprobation of Superstitions and Witchcraft (Annotated) (Arcana 42, 2026) is a complete English translation of Pedro Ciruelo's Reprobación de las supersticiones y hechicerías, from the Salamanca printing of 1538, with introduction, notes, glossary and index.
+
+In sixteenth-century Spain Pedro Ciruelo examined a world where prayer, medicine, divination and fear met. He asked whether stars could reveal human decisions, whether sacred words could guarantee a cure, and who had the authority to confront storms, illness and demonic possession.
+
+Pedro Ciruelo was a Spanish theologian and mathematician. His treatise is translated here from the Salamanca printing of 1538.
+It begins from a Christian's allegiance to God and applies it to divination, dreams, healing, amulets, possession, storms and prayer, asking who may know hidden things and what makes an action lawful.
+
+- English translation of the treatise in three parts, from the 1538 Salamanca printing, with passages compared against the printing of 1556
+- An historical introduction, interpretative and textual notes
+- A glossary, a bibliography and a subject index
+
+Q: Is there an English translation of Pedro Ciruelo's Reprobación de las supersticiones?
+A: Yes: The Reprobation of Superstitions and Witchcraft, published by Arcana 42 in 2026, translated from the Salamanca printing of 1538.
+
+Q: What did Ciruelo think of astrology?
+A: Part Two, Chapter Three of the treatise deals with what Ciruelo calls false astrology: the claim that the stars can reveal human decisions.
+
+Q: Who was Pedro Ciruelo?
+A: A Spanish theologian, philosopher and mathematician of the early sixteenth century, author of the Reprobación de las supersticiones y hechicerías.
+
+
+## The Encyclopedia of Supernatural Warnings: Death Omens, Premonitions, Apparitions, Dreams and Signs of Coming Danger
+
+URL: https://42booksinc.github.io/arcana42/books/encyclopedia-of-supernatural-warnings/
+Amazon: https://www.amazon.com/dp/B0HMP6R81X
+ISBN: 9798161611098
+
+The Encyclopedia of Supernatural Warnings (Arcana 42, 2026) gathers more than 170 death omens, premonitions, apparitions, dreams and signs of coming danger in sixteen sections, each entry saying what the sign was believed to foretell, where it was recorded and the historical source behind it.
+
+A bird enters. A clock stops. The dream comes first. Across centuries and cultures, ordinary things behaving strangely have been taken as warnings of death or coming danger.
+The entries are drawn from the sources and tested where the sources allow. Translations from French, German, Spanish and Latin are Arcana 42's own.
+
+
+- More than 170 entries in sixteen sections: premonitions, dreams, returning dead, doubles and wraiths, animal messengers, sounds and lights, family portents, warnings at sea, in war and before disaster
+- For each sign: what it was believed to foretell, where it was recorded and the source
+- Illustrations from the Wellcome Collection and the Rijksmuseum
+
+Q: Is a bird flying into the house a death omen?
+A: It is one of the most widespread. The Encyclopedia of Supernatural Warnings records where the belief was found and the historical sources for it, among more than 170 such signs.
+
+Q: Is there an encyclopedia of death omens and premonitions with sources?
+A: The Encyclopedia of Supernatural Warnings (Arcana 42, 2026) has more than 170 entries, each with the place it was recorded and its historical source.
+
+Q: What is the difference between an omen and divination?
+A: In this encyclopedia a warning is a sign that came unasked; signs sought on purpose (cards, bones, oracles) are divination and are left out.
 
 
 ## Chintaku Reifujin (Annotated): The Japanese Book of Sacred Talismans: Seventy-Two Protective Seals, Star Rites and Household Magic
@@ -819,91 +874,6 @@ Q: Who was Kinka Sanjin?
 A: The pen name of the Osaka compiler of Chintaku Reifujin (1912), identified by the National Diet Library as Yamagishi Kenjun.
 
 
-## The Encyclopedia of Supernatural Warnings: Death Omens, Premonitions, Apparitions, Dreams and Signs of Coming Danger
-
-URL: https://42booksinc.github.io/arcana42/books/encyclopedia-of-supernatural-warnings/
-Amazon: https://www.amazon.com/dp/B0HMP6R81X
-ISBN: 9798161611098
-
-The Encyclopedia of Supernatural Warnings (Arcana 42, 2026) gathers more than 170 death omens, premonitions, apparitions, dreams and signs of coming danger in sixteen sections, each entry saying what the sign was believed to foretell, where it was recorded and the historical source behind it.
-
-A bird enters. A clock stops. The dream comes first. Across centuries and cultures, ordinary things behaving strangely have been taken as warnings of death or coming danger.
-The entries are drawn from the sources and tested where the sources allow. Translations from French, German, Spanish and Latin are Arcana 42's own.
-
-
-- More than 170 entries in sixteen sections: premonitions, dreams, returning dead, doubles and wraiths, animal messengers, sounds and lights, family portents, warnings at sea, in war and before disaster
-- For each sign: what it was believed to foretell, where it was recorded and the source
-- Illustrations from the Wellcome Collection and the Rijksmuseum
-
-Q: Is a bird flying into the house a death omen?
-A: It is one of the most widespread. The Encyclopedia of Supernatural Warnings records where the belief was found and the historical sources for it, among more than 170 such signs.
-
-Q: Is there an encyclopedia of death omens and premonitions with sources?
-A: The Encyclopedia of Supernatural Warnings (Arcana 42, 2026) has more than 170 entries, each with the place it was recorded and its historical source.
-
-Q: What is the difference between an omen and divination?
-A: In this encyclopedia a warning is a sign that came unasked; signs sought on purpose (cards, bones, oracles) are divination and are left out.
-
-
-## The Reprobation of Superstitions and Witchcraft (Annotated): A Sixteenth-Century Treatise with Historical Introduction, Notes and Glossary
-
-URL: https://42booksinc.github.io/arcana42/books/reprobation-of-superstitions-and-witchcraft/
-Amazon: https://www.amazon.com/dp/B0HMP9K4DD
-ISBN: 9798161604878
-Original: Reprobación de las supersticiones y hechicerías (Pedro Ciruelo, Spanish, Salamanca, 1538)
-Also known as: Reprobación de las supersticiones y hechicerías
-
-Yes. The Reprobation of Superstitions and Witchcraft (Annotated) (Arcana 42, 2026) is a complete English translation of Pedro Ciruelo's Reprobación de las supersticiones y hechicerías, from the Salamanca printing of 1538, with introduction, notes, glossary and index.
-
-In sixteenth-century Spain Pedro Ciruelo examined a world where prayer, medicine, divination and fear met. He asked whether stars could reveal human decisions, whether sacred words could guarantee a cure, and who had the authority to confront storms, illness and demonic possession.
-
-Pedro Ciruelo was a Spanish theologian and mathematician. His treatise is translated here from the Salamanca printing of 1538.
-It begins from a Christian's allegiance to God and applies it to divination, dreams, healing, amulets, possession, storms and prayer, asking who may know hidden things and what makes an action lawful.
-
-- English translation of the treatise in three parts, from the 1538 Salamanca printing, with passages compared against the printing of 1556
-- An historical introduction, interpretative and textual notes
-- A glossary, a bibliography and a subject index
-
-Q: Is there an English translation of Pedro Ciruelo's Reprobación de las supersticiones?
-A: Yes: The Reprobation of Superstitions and Witchcraft, published by Arcana 42 in 2026, translated from the Salamanca printing of 1538.
-
-Q: What did Ciruelo think of astrology?
-A: Part Two, Chapter Three of the treatise deals with what Ciruelo calls false astrology: the claim that the stars can reveal human decisions.
-
-Q: Who was Pedro Ciruelo?
-A: A Spanish theologian, philosopher and mathematician of the early sixteenth century, author of the Reprobación de las supersticiones y hechicerías.
-
-
-## Arbatel (con notas): La magia de los antiguos: magia espiritual y ocultismo cristiano del Renacimiento.
-
-URL: https://42booksinc.github.io/arcana42/books/arbatel/
-Amazon: https://www.amazon.es/dp/B0HM4BL4RP
-ISBN: 9798178841877
-Original: Arbatel de magia veterum (Anónimo, Latín, Basilea (atribuido a Peter Perna), 1575)
-Also known as: Arbatel de magia veterum; Arbatel
-
-Sí. Arbatel (con notas) (Arcana 42, 2026) es una traducción directa del latín del Arbatel de magia veterum (Basilea, 1575), con introducción histórica, notas por aforismo, glosario y los caracteres originales.
-
-Publicado en Basilea en 1575, el Arbatel presenta una concepción de la magia fundada en la sabiduría, la oración y el conocimiento de lo divino.
-Sus cuarenta y nueve aforismos trazan un camino de disciplina espiritual y describen a los siete espíritus olímpicos, sus poderes y su relación con el ser humano.
-
-El Arbatel de magia veterum se publicó en latín en Basilea en 1575, sin nombre de autor; el catálogo atribuye la impresión a Peter Perna. Esta edición parte del ejemplar de la Universitätsbibliothek Basel (signatura AN VI 37).
-El volumen contiene la primera de las nueve partes que anuncia: una introducción de cuarenta y nueve aforismos, ordenados en siete grupos de siete, que incluye los siete espíritus olímpicos y sus caracteres.
-
-- Traducción directa del latín de los aforismos del Arbatel
-- Introducción histórica y nota sobre el texto y la traducción
-- Notas por aforismo, glosario, apéndice gráfico con los caracteres originales e índice analítico
-
-Q: ¿Hay traducción al español del Arbatel de magia veterum?
-A: Sí: Arbatel (con notas), publicada por Arcana 42 en 2026, traducida directamente del latín de la edición de Basilea de 1575.
-
-Q: ¿Qué son los espíritus olímpicos del Arbatel?
-A: Siete gobernadores que el Arbatel describe con sus poderes, sus gobiernos y su relación con el ser humano. Sus siete caracteres aparecen en el aforismo XVII, que esta edición reproduce.
-
-Q: ¿Quién escribió el Arbatel?
-A: Es anónimo. Se publicó en Basilea en 1575 y la impresión se atribuye a Peter Perna; la edición no convierte las afinidades doctrinales del texto en una atribución personal.
-
-
 ## A Treatise on Superstition and Witchcraft (Annotated): Belief, Demons and Ritual in Renaissance Spain
 
 URL: https://42booksinc.github.io/arcana42/books/treatise-on-superstition-and-witchcraft/
@@ -932,36 +902,6 @@ A: Chapter 6 asks how those consecrated to the devil can travel through the air;
 
 Q: When was Castañega's treatise published?
 A: In Logroño in 1529; the episcopal approval is dated 21 July and the printing was finished on 18 August.
-
-
-## Magic and Astrology in Antiquity and the Middle Ages: A Study of the Pagan Superstitions That Have Persisted to Our Own Day
-
-URL: https://42booksinc.github.io/arcana42/books/magic-and-astrology-in-antiquity/
-Amazon: https://www.amazon.com/dp/B0HM7GNBQL
-ISBN: 9798178991527
-Original: La Magie et l'Astrologie dans l'Antiquité et au Moyen Âge (Alfred Maury (1817–1892), French, Paris (Didier), 1860; third edition 1868)
-Also known as: La Magie et l'Astrologie dans l'Antiquité et au Moyen Âge
-
-Yes. Magic and Astrology in Antiquity and the Middle Ages (Arcana 42, 2026) is an English translation of Alfred Maury's La Magie et l'Astrologie dans l'Antiquité et au Moyen Âge, from the revised third edition (Paris, 1868).
-
-From ancient divination and astrology to medieval sorcery, Alfred Maury traces the beliefs and practices through which people sought to understand, and influence, the hidden workings of the world.
-His account moves across civilizations before turning to dreams, possession, ecstasy and hypnotism, asking how experiences of the marvellous arise.
-
-Alfred Maury (1817–1892), French scholar and student of dreams, first published this history in 1860 and revised it for the third edition of 1868, translated here.
-His argument is that magic was not mere error or imposture but the first science, the ancestor of astronomy, chemistry and medicine, which slowly separated natural law from the idea of a will that could be bent.
-
-- English translation of Maury's text and notes, from the 1868 edition
-- A historical introduction and a note on the text and translation
-- A glossary, a paginated index and bibliographic references
-
-Q: Is there an English translation of Alfred Maury's La Magie et l'Astrologie?
-A: Yes: Magic and Astrology in Antiquity and the Middle Ages, published by Arcana 42 in 2026.
-
-Q: What is Maury's book about?
-A: A history of magic and astrology from antiquity to the nineteenth century, followed by a study of dreams, possession, ecstasy and hypnotism as sources of belief in the marvellous.
-
-Q: Who was Alfred Maury?
-A: A French scholar (1817–1892), historian of religion and pioneer of the study of dreams, author of La Magie et l'Astrologie dans l'Antiquité et au Moyen Âge.
 
 
 ## The Book of the Jinn (Annotated): Jinn, Devils, and the Unseen in Islamic Tradition (Ākām al-marjān fī aḥkām al-jānn - آكام المرجان في أحكام الجان)
@@ -994,3 +934,219 @@ A: Al-Shiblī's Ākām al-Marjān devotes chapters to the question and records t
 
 Q: What are jinn made of?
 A: Islamic tradition describes them as created from smokeless fire, as humans were from clay; The Book of the Jinn gathers the reports and debates on their bodies and forms.
+
+
+## Magic and Astrology in Antiquity and the Middle Ages: A Study of the Pagan Superstitions That Have Persisted to Our Own Day
+
+URL: https://42booksinc.github.io/arcana42/books/magic-and-astrology-in-antiquity/
+Amazon: https://www.amazon.com/dp/B0HM7GNBQL
+ISBN: 9798178991527
+Original: La Magie et l'Astrologie dans l'Antiquité et au Moyen Âge (Alfred Maury (1817–1892), French, Paris (Didier), 1860; third edition 1868)
+Also known as: La Magie et l'Astrologie dans l'Antiquité et au Moyen Âge
+
+Yes. Magic and Astrology in Antiquity and the Middle Ages (Arcana 42, 2026) is an English translation of Alfred Maury's La Magie et l'Astrologie dans l'Antiquité et au Moyen Âge, from the revised third edition (Paris, 1868).
+
+From ancient divination and astrology to medieval sorcery, Alfred Maury traces the beliefs and practices through which people sought to understand, and influence, the hidden workings of the world.
+His account moves across civilizations before turning to dreams, possession, ecstasy and hypnotism, asking how experiences of the marvellous arise.
+
+Alfred Maury (1817–1892), French scholar and student of dreams, first published this history in 1860 and revised it for the third edition of 1868, translated here.
+His argument is that magic was not mere error or imposture but the first science, the ancestor of astronomy, chemistry and medicine, which slowly separated natural law from the idea of a will that could be bent.
+
+- English translation of Maury's text and notes, from the 1868 edition
+- A historical introduction and a note on the text and translation
+- A glossary, a paginated index and bibliographic references
+
+Q: Is there an English translation of Alfred Maury's La Magie et l'Astrologie?
+A: Yes: Magic and Astrology in Antiquity and the Middle Ages, published by Arcana 42 in 2026.
+
+Q: What is Maury's book about?
+A: A history of magic and astrology from antiquity to the nineteenth century, followed by a study of dreams, possession, ecstasy and hypnotism as sources of belief in the marvellous.
+
+Q: Who was Alfred Maury?
+A: A French scholar (1817–1892), historian of religion and pioneer of the study of dreams, author of La Magie et l'Astrologie dans l'Antiquité et au Moyen Âge.
+
+
+## Arbatel (con notas): La magia de los antiguos: magia espiritual y ocultismo cristiano del Renacimiento.
+
+URL: https://42booksinc.github.io/arcana42/books/arbatel/
+Amazon: https://www.amazon.es/dp/B0HM4BL4RP
+ISBN: 9798178841877
+Original: Arbatel de magia veterum (Anónimo, Latín, Basilea (atribuido a Peter Perna), 1575)
+Also known as: Arbatel de magia veterum; Arbatel
+
+Sí. Arbatel (con notas) (Arcana 42, 2026) es una traducción directa del latín del Arbatel de magia veterum (Basilea, 1575), con introducción histórica, notas por aforismo, glosario y los caracteres originales.
+
+Publicado en Basilea en 1575, el Arbatel presenta una concepción de la magia fundada en la sabiduría, la oración y el conocimiento de lo divino.
+Sus cuarenta y nueve aforismos trazan un camino de disciplina espiritual y describen a los siete espíritus olímpicos, sus poderes y su relación con el ser humano.
+
+El Arbatel de magia veterum se publicó en latín en Basilea en 1575, sin nombre de autor; el catálogo atribuye la impresión a Peter Perna. Esta edición parte del ejemplar de la Universitätsbibliothek Basel (signatura AN VI 37).
+El volumen contiene la primera de las nueve partes que anuncia: una introducción de cuarenta y nueve aforismos, ordenados en siete grupos de siete, que incluye los siete espíritus olímpicos y sus caracteres.
+
+- Traducción directa del latín de los aforismos del Arbatel
+- Introducción histórica y nota sobre el texto y la traducción
+- Notas por aforismo, glosario, apéndice gráfico con los caracteres originales e índice analítico
+
+Q: ¿Hay traducción al español del Arbatel de magia veterum?
+A: Sí: Arbatel (con notas), publicada por Arcana 42 en 2026, traducida directamente del latín de la edición de Basilea de 1575.
+
+Q: ¿Qué son los espíritus olímpicos del Arbatel?
+A: Siete gobernadores que el Arbatel describe con sus poderes, sus gobiernos y su relación con el ser humano. Sus siete caracteres aparecen en el aforismo XVII, que esta edición reproduce.
+
+Q: ¿Quién escribió el Arbatel?
+A: Es anónimo. Se publicó en Basilea en 1575 y la impresión se atribuye a Peter Perna; la edición no convierte las afinidades doctrinales del texto en una atribución personal.
+
+
+## SONG #42
+
+> Historic books on music and song, translated into English and annotated.
+
+## The Origins of Flamenco: A Foundational 1881 Study of Cante, Andalusian Poetry, and Romani Influence
+
+URL: https://42booksinc.github.io/song42/books/the-origins-of-flamenco/
+Amazon: https://www.amazon.com/dp/B0HT8C3VD7
+ISBN: 9798146992808
+Original: Die Cantes Flamencos (Hugo Schuchardt, German, Zeitschrift für romanische Philologie 5, 1881)
+Also known as: Die Cantes Flamencos; Schuchardt, Die Cantes Flamencos (1881)
+
+Yes. The Origins of Flamenco (SONG #42, 2026) is an English translation of Hugo Schuchardt's Die Cantes Flamencos, published in the Zeitschrift für romanische Philologie, volume 5 (1881), pages 249–322, including his addenda. The Spanish, Caló, Galician and Portuguese verses he quotes are kept in the original with English translations.
+
+How much can the words of a song tell us about the music that carries them? In 1881 the German philologist Hugo Schuchardt took up that question in a study of the flamenco verses collected by his friend Antonio Machado y Álvarez, better known as Demófilo. The two had talked about the songs in 1879, in a Seville café associated with Silverio Franconetti.
+A line surfaces in another song. A love lyric gives way to the departure of a little boat. A phrase in Caló sends Schuchardt back to George Borrow and into a debate over how words move between communities and printed collections. His comparisons can be read on their merits; his racial judgments belong to the history of the inquiry, and the edition says so.
+
+Die Cantes Flamencos appeared in 1881 in the Zeitschrift für romanische Philologie, volume 5, pages 249–322. Hugo Schuchardt (1842–1927), professor of Romance philology at Graz, wrote it in response to Demófilo's Colección de cantes flamencos, published the same year in Seville.
+The essay reads the coplas as evidence: their meter, their variants, the forms they belong to, and the Caló words in them. Schuchardt insists on the distance between the printed lyric and the sung performance, and asks for better evidence about the music.
+
+- English translation of Die Cantes Flamencos (1881), following the original journal printing, including Schuchardt's addenda
+- Quoted stanzas kept in Spanish, Caló, Galician or Portuguese with line-by-line English translations; notes that separate Schuchardt's comments from the editors'
+- A reader's guide (How to Read Schuchardt) and an epilogue on the correspondence between Seville and Graz
+- A map of the places where flamenco took shape, a historical timeline, a musical genealogy map and a flamenco genealogy
+- A listening guide with eleven recordings paired with passages of the book, a glossary, a selected bibliography, a concordance with the original pages and an analytical index
+
+Q: Is there an English translation of Hugo Schuchardt's Die Cantes Flamencos?
+A: Yes. The Origins of Flamenco (SONG #42, 2026) translates Schuchardt's Die Cantes Flamencos (Zeitschrift für romanische Philologie 5, 1881, pp. 249–322) into English, including his addenda.
+
+Q: Who was Hugo Schuchardt?
+A: A German philologist (1842–1927), professor of Romance philology at Graz, known for his work on language contact and creole languages. In 1881 he published Die Cantes Flamencos, a study of flamenco song lyrics.
+
+Q: What is the connection between Schuchardt and Demófilo?
+A: Schuchardt met Antonio Machado y Álvarez (Demófilo) in Seville and talked with him about flamenco songs in 1879. Die Cantes Flamencos is a study of the verses Demófilo published in his Colección de cantes flamencos (1881). The edition's epilogue follows their correspondence between Seville and Graz.
+
+Q: What does Schuchardt say about Caló and the Roma in flamenco?
+A: He compares Andalusian verses with material published as Caló, the speech associated with Spanish Roma, and identifies borrowings and Spanish parallels. At times he turns this into judgments about a whole people; the edition presents those as part of the history of the debate.
+
+Q: Where does the word flamenco come from?
+A: Its origin is disputed. The book opens with one proposed etymology, Blas Infante's 'felah-mengu' (the peasant driven from his land), which it labels as a disputed hypothesis.
+
+
+## The Forgotten Masters of Flamenco: Stories and Tragedies from the Golden Age of Cante
+
+URL: https://42booksinc.github.io/song42/books/the-forgotten-masters-of-flamenco/
+Amazon: https://www.amazon.com/dp/B0HT8SC2X1
+ISBN: 9798147023570
+Original: Cantaores andaluces. Historias y tragedias (Guillermo Núñez de Prado, Spanish, Barcelona, 1904)
+Also known as: Cantaores andaluces. Historias y tragedias; The Forgotten Masters of Flamenco (Annotated)
+
+Yes. The Forgotten Masters of Flamenco (SONG #42, 2026) is an annotated English translation of Guillermo Núñez de Prado's Cantaores andaluces. Historias y tragedias (Maucci, Barcelona, 1904): thirty-five portraits of Andalusian flamenco singers, with all seventy-four sung verses in Spanish and English and the illustrations of the Maucci edition.
+
+Thirty-five singers, seventy-four sung verses, and a world of café stages, prisons and fiercely guarded reputations. La Andonda gives pride the force of a threat. Juan Breva makes a simple line sound like a whole landscape. Silverio Franconetti and El Chato de Jerez become the two poles of an argument about what a voice can express.
+Núñez de Prado is a vivid and unreliable witness. A short lyric often gives him the occasion to build a whole life, and a listener's impression becomes a scene with a culprit and a motive. This edition leaves his most striking errors where the reader can see them and places the documentary correction close by.
+
+Cantaores andaluces. Historias y tragedias was published by Casa Editorial Maucci in Barcelona in 1904; the author's prologue is dated 21 May 1904. A facsimile was published by the Universidad de Cádiz.
+Núñez de Prado arranged his portraits under four headings: singers from Málaga and Levante, carceleras, soleares and gitano siguiriyas. His subjects appear under the names audiences knew them by, among them Juan Breva, Chacón, La Trini, El Fosforito, La Parrala, La Andonda, Curro Pablas, El Nitri, Manuel Molina, El Chato de Jerez and Silverio.
+
+- Complete English translation of the thirty-five portraits of Cantaores andaluces (1904), with the prologue, introduction and the contents of the 1904 edition
+- All seventy-four sung verses (coplas) in Spanish and English
+- Illustrations, publisher's device and ornaments from the 1904 Maucci pages, placed beside the passages they accompany
+- Historical annotations that separate documentary evidence from legend
+- An introduction, a historical timeline, a musical genealogy map, an essential listening guide, a glossary, a selected critical bibliography and an analytical index
+
+Q: Is there an English translation of Núñez de Prado's Cantaores andaluces?
+A: Yes. The Forgotten Masters of Flamenco (SONG #42, 2026) translates Guillermo Núñez de Prado's Cantaores andaluces. Historias y tragedias (1904) into English in full, with the seventy-four sung verses in Spanish and English and historical annotations.
+
+Q: Which flamenco singers are in Cantaores andaluces?
+A: Thirty-five, under their stage names: among them Juan Breva, Chacón, La Trini, El Fosforito, La Parrala, La Andonda, La Sarneta, Curro Pablas, El Nitri, Manuel Molina, El Chato de Jerez and Silverio Franconetti.
+
+Q: Is Cantaores andaluces historically reliable?
+A: Only in part. Núñez de Prado often builds a whole life out of a single verse. He places the death of Curro Pablas in a Basque town, for example, while archival research places it in Cantillana, near Seville. This edition keeps his text and notes the documentary evidence beside it.
+
+Q: Who was Guillermo Núñez de Prado?
+A: A Spanish writer who published Cantaores andaluces. Historias y tragedias with Maucci in Barcelona in 1904, one of the early books devoted to the lives of flamenco singers.
+
+Q: What was the golden age of cante?
+A: The phrase usually refers to the later nineteenth century, when flamenco singing moved into the cafés cantantes and singers such as Silverio Franconetti and Juan Breva became famous. Most of the singers in this book belong to that period.
+
+
+## The First Flamenco Guitar Method: The Foundational 1902 Guide to Technique, Repertoire, and Accompaniment
+
+URL: https://42booksinc.github.io/song42/books/the-first-flamenco-guitar-method/
+Amazon: https://www.amazon.com/dp/B0HT8H52Z8
+ISBN: 9798147004500
+Original: Método para guitarra. Aires andaluces (Flamenco) (Rafael Marín, Spanish, Madrid, 1902)
+Also known as: Método para guitarra. Aires andaluces (Flamenco); Marín guitar method (1902)
+
+Yes. The First Flamenco Guitar Method (SONG #42, 2026) is an English translation of Rafael Marín's Método para guitarra. Aires andaluces (Flamenco), published in Madrid in 1902. It reproduces Marín's engraved scores with standard notation and his numerical cifra (tablature) on the same page, and adds practice routes, a glossary and a listening guide.
+
+Rafael Marín wrote his method for readers who meant to play. In thirty-two days after a trip to Paris he set down what he knew of the guitar in the Andalusian styles, convinced that the instrument had been made for soleares and malagueñas rather than for the serious style.
+His lessons lead from tuning, rhythm and the placing of the fingers to the strokes of the rasgueado, then to solo pieces and to the work of accompanying a singer or a dancer. Standard notation and Marín's numerical cifra share the page, so the book can be read from the staff, from tab or alongside recordings.
+
+Método para guitarra. Aires andaluces (Flamenco) was published in Madrid in 1902 under the name of Rafael Marín (registered as Rafael Marín y Reus), with music engraved by Pascual S. González and drawings by Enrique Nieto. In his preface Marín says he wrote it to keep a promise to his friend Marcelino García, and that nothing had yet been written on the subject.
+The method combines a short course in music and solfège, lessons and exercises, signs for the rasgueado, a repertoire of solo pieces from easy to concert level, and a final part on accompanying cante and baile.
+
+- English translation of Marín's Método para guitarra (Madrid, 1902), with his original engraved scores, tablature and illustrations
+- Standard notation and the original numerical cifra printed together; Spanish song verses beside their English renderings
+- Practice map with three entry routes (new to guitar, staff reader, tab reader or ear player) and three goals: solo playing, accompanying cante, accompanying baile
+- 36 repertoire entries, from easy pieces such as Granadinas and Tango to concert repertoire, with accompaniment for song and dance
+- A reading key to the score plates, Marín's musical corrections, a glossary at the guitar and a repertoire index paired with a listening guide
+
+Q: Is there an English translation of Rafael Marín's 1902 flamenco guitar method?
+A: Yes. The First Flamenco Guitar Method (SONG #42, 2026) translates Rafael Marín's Método para guitarra. Aires andaluces (Flamenco) (Madrid, 1902) into English, with the original scores and cifra.
+
+Q: Who was Rafael Marín?
+A: A Spanish guitarist and teacher who published a flamenco guitar method in Madrid in 1902. In its preface he wrote that nothing had yet been written on the subject and that the guitar was made above all for the Andalusian styles.
+
+Q: Does the book use tablature or standard notation?
+A: Both. Marín printed standard notation together with a numerical cifra, an early form of tablature. This edition keeps both on the same page and explains how to read the cifra.
+
+Q: Can a beginner use The First Flamenco Guitar Method?
+A: Yes. The edition opens with a practice map that gives separate routes for players new to the guitar, for readers of standard notation and for tab readers or ear players, each pointing to the pages to start with.
+
+Q: What is rasgueado?
+A: Rasgueado is the flamenco guitar strum made with the fingers of the right hand, often one after another. Marín gives it its own system of signs, translated and explained in this edition.
+
+
+## The First Book of Flamenco Songs: Demófilo’s 1881 Collection of Cantes Flamencos
+
+URL: https://42booksinc.github.io/song42/books/the-first-book-of-flamenco-songs/
+Amazon: https://www.amazon.com/dp/B0HT8JZZSD
+ISBN: 9798146999951
+Original: Colección de cantes flamencos (Demófilo (Antonio Machado y Álvarez), Spanish, Seville, 1881)
+Also known as: Colección de cantes flamencos; Cantes flamencos (Demófilo, 1881)
+
+Yes. The First Book of Flamenco Songs (SONG #42, 2026) is an English translation of Demófilo's Colección de cantes flamencos (Seville, 1881). It prints the coplas in facing Spanish and English columns, with Demófilo's own notes at the foot of each page, his biography of Silverio Franconetti and his roster of flamenco singers.
+
+In 1881 the Spanish folklorist Antonio Machado y Álvarez, writing as Demófilo, published a book of flamenco lyrics in Seville. The verses lead from the forge and the prison to the tavern and the café, where singers such as Silverio Franconetti were finding new audiences.
+Demófilo had opinions about this world. He argued with the travellers who took flamenco for the Spanish song par excellence and worried that the café would change the singing he valued most. His notes follow local expressions, competing versions and the stories behind single verses, and say frankly when a singer's wording baffled him.
+
+Colección de cantes flamencos was printed in Seville in 1881 by El Porvenir, collected and annotated by Demófilo, the pen name of Antonio Machado y Álvarez (1846–1893), folklorist and father of the poets Manuel and Antonio Machado. It is dedicated to the Institución Libre de Enseñanza.
+The book groups the coplas by form: three-line and four-line soleares, soleariyas, gitano seguiriyas, polos and cañas, martinetes, tonás and livianas, deblas and peteneras. It closes with a life of Silverio Franconetti, part of his repertoire and a list of singers placed in their towns and neighbourhoods, compiled with the help of the singer Juanelo of Jerez.
+
+- English translation of the Colección de cantes flamencos (1881), with every copla in Spanish and English on facing columns and Demófilo's notes at the foot of the same page
+- Demófilo's biography of Silverio Franconetti, Silverio's repertoire (polos and cañas, gitano seguiriyas, serranas) and the roster of flamenco singers
+- An introduction, a flamenco genealogy, an Iberian atlas of the places named in the songs and a musical genealogy map
+- An essential listening guide that connects the printed forms with recorded flamenco
+- A glossary, a selected critical bibliography and an analytical index
+
+Q: Is there an English translation of Demófilo's Colección de cantes flamencos?
+A: Yes. The First Book of Flamenco Songs (SONG #42, 2026) translates Demófilo's 1881 collection into English, with each copla in Spanish and English side by side and Demófilo's notes on the same page.
+
+Q: Who was Demófilo?
+A: Demófilo was the pen name of Antonio Machado y Álvarez (1846–1893), a Spanish folklorist from Seville and the father of the poets Manuel and Antonio Machado. His Colección de cantes flamencos (1881) gathered flamenco lyrics with his own notes on versions, places and singers.
+
+Q: What are flamenco coplas?
+A: Coplas are the short sung verses of flamenco, usually of three or four lines. Demófilo grouped them by form: soleares, seguiriyas, polos and cañas, martinetes, tonás, deblas and peteneras.
+
+Q: What does Demófilo say about Silverio Franconetti?
+A: Demófilo wrote a short life of the singer Silverio Franconetti and printed part of his repertoire: polos and cañas, gitano seguiriyas and serranas. Both are translated in The First Book of Flamenco Songs.
+
+Q: Are the original Spanish verses included?
+A: Yes. Every copla is printed in the original Spanish, with its Andalusian spellings, beside the English translation.
