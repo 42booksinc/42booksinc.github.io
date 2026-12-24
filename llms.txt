@@ -57,6 +57,12 @@ Independent publisher of translated and annotated editions of old books. Each im
 
 > Historic books on music and song, translated into English and annotated.
 
+### Topics
+
+- [Flamenco](https://42booksinc.github.io/song42/topics/flamenco/): English translations of early books on flamenco: Demófilo's collection of cantes flamencos and Hugo Schuchardt's study of the same songs, both from 1881, Rafael Marín's guitar method of 1902 and Guillermo Núñez de Prado's portraits of Andalusian singers from 1904.
+- [Classical Music and Opera](https://42booksinc.github.io/song42/topics/classical-music-and-opera/): Biography, criticism and polemic from the concert hall and the opera house, in English translation: Sacchi's life of Farinelli (1784), Carpani's letters on Haydn (1812), Oulibicheff's case against the late Beethoven (1857), César Cui on music in Russia (1880) and Nietzsche's writings on music (1858–1888).
+- [Music of Latin America](https://42booksinc.github.io/song42/topics/music-of-latin-america-and-portugal/): Studies from the 1920s in which Latin American writers set out where their countries' music came from, translated into English: Eduardo Sánchez de Fuentes on Cuba (1923), Vicente Rossi on candombe, milonga and tango (1926), Mário de Andrade on Brazil (1928) and Rubén M. Campos on Mexico (1928).
+
 ### Books
 
 - [The Roots of Cuban Music](https://42booksinc.github.io/song42/books/the-roots-of-cuban-music/): Yes. The Roots of Cuban Music (SONG #42, 2026) is an English translation of Eduardo Sánchez de Fuentes's El folk-lor en la música cubana (Havana, 1923), with the prefatory letter by José María Chacón y Calvo and the lecture Cuba and Its Musicians, plus selected plates from the 1923 edition, a glossary, a chronology and a listening guide.
